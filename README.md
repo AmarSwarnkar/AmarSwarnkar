@@ -90,8 +90,14 @@ A travel analytics project exploring flight, hotel, and user data, with regressi
 
 ## Education & professional foundation
 
+- **Master of Science in Computer Science: Artificial Intelligence and Machine Learning — Currently enrolled**  
+  AlmaBetter Innovarsity, a full constituent college of Woolf. The academic enrollment letter describes the programme as ECTS-accredited.  
+  - Enrollment date: **13 July 2025**
+  - Typical graduation date: **13 January 2027** (subject to individual academic progress and applicable programme arrangements)
+  - Programme study commitment: **2,250 hours**
+  - Woolf is identified in the enrollment letter as an accredited European Higher Education Institution (license 2019-015).
+
 - **B.E. in Mechanical Engineering** — Institute of Technology, Korba; Chhattisgarh Swami Vivekanand Technical University (CSVTU).
-- **Data Science, AI & Machine Learning training** — AlmaBetter.
 - **Earlier professional experience:** approximately five years across site, fabrication, and automobile training work in Odisha and Chhattisgarh.
 
 My engineering background helps me approach analytics with process awareness, structured problem-solving, and an understanding of operational constraints. I am now applying that foundation to data-driven decision-making.
