@@ -19,58 +19,102 @@ My strongest near-term fit is **Data Analyst and BI Analyst** roles, with applie
 
 ## Featured projects
 
+I present these projects using the **STAR approach (Situation, Task, Action, Result)** so recruiters can quickly understand the business context, the work performed, the tools applied, and the demonstrated outcome.
+
 ### 1. Integrated Retail Analytics for Store Optimization
 **Python · Pandas · Scikit-learn · XGBoost · Streamlit · Plotly**
 
-An end-to-end retail analytics project integrating weekly sales, store attributes, and external features across 45 stores and 81 departments.
+**Situation:** Retail performance data was spread across weekly sales, store attributes, and external features, making it difficult to assess performance and identify patterns across stores and departments.
 
-- Built an interactive, four-page Streamlit dashboard for executive overview, forecasting, anomaly detection, and store segmentation.
-- Developed a tuned XGBoost weekly sales forecasting workflow. Reported test results: **R² 0.9866, WAPE 7.54%, MAE 1,211.13**.
-- Applied IQR and Isolation Forest methods to flag unusual observations for further investigation.
-- Used K-Means and PCA to explore structural and behavioral store segments.
-- Documented business recommendations, validation approach, and analytical limitations.
+**Task:** Build an analytical solution to examine sales performance, forecast weekly sales, flag unusual observations, and explore store segments.
+
+**Action:**
+- Integrated and analyzed data covering **45 stores, 81 departments, and 143 weeks**.
+- Built a four-page Streamlit dashboard covering executive overview, forecasting, anomaly detection, and store segmentation.
+- Developed and evaluated a tuned XGBoost weekly sales forecasting workflow.
+- Applied IQR and Isolation Forest to flag unusual observations, and K-Means/PCA to explore store segments.
+
+**Result:**
+- Forecast test performance: **R² 0.9866 · WAPE 7.54% · MAE 1,211.13**.
+- Delivered an interactive dashboard that brings performance analysis and multiple analytical workflows into one interface.
+- Documented validation choices, interpretation, and limitations; flagged anomalies are candidates for investigation, not confirmed errors or fraud.
 
 **[Repository](https://github.com/AmarSwarnkar/Industrial-Operations-Business-Intelligence) · [Live Streamlit dashboard](https://industrial-operations-business-intelligence-rikd7jy28iggwpxj5z.streamlit.app/) · [Project notebook](https://github.com/AmarSwarnkar/Industrial-Operations-Business-Intelligence/blob/main/Integrated%20Retail%20Analytics%20for%20Store%20Optimization.ipynb)**
 
 ### 2. Banking Analytics & Distributed Machine Learning
 **Python · PySpark · Spark MLlib · Pandas · NumPy · SciPy · Scikit-learn**
 
-A banking subscription classification project using a 4,521-row dataset.
+**Situation:** A banking marketing dataset contained customer and campaign attributes that could be explored to understand subscription outcomes and build a classification workflow.
 
-- Performed exploratory analysis, statistical hypothesis testing, and feature engineering.
-- Used PCA to reduce 59 encoded features to 10 components.
-- Compared Logistic Regression, Random Forest, and Gradient-Boosted Tree models.
-- Applied Grid Search with 3-fold cross-validation and evaluated classification performance using ROC-AUC and PR-AUC.
-- Practiced distributed data processing with Spark in local[*] mode.
+**Task:** Analyze the data, investigate relationships, prepare features, and compare classification models using appropriate validation and evaluation methods.
+
+**Action:**
+- Explored a dataset of **4,521 records and 17 original columns**; performed exploratory analysis and statistical hypothesis testing.
+- Engineered model features and used PCA to reduce **59 encoded features to 10 components**.
+- Compared Logistic Regression, Random Forest, and Gradient-Boosted Tree classifiers.
+- Used Grid Search with **3-fold cross-validation** and assessed models with ROC-AUC and PR-AUC.
+- Practiced Spark-based processing using PySpark in **local[*] mode**.
+
+**Result:**
+- Built a reproducible model-comparison workflow and evaluated the trade-offs between candidate classifiers.
+- Recorded an optimized Gradient-Boosted Tree ROC-AUC of **0.7124** in the project evaluation; this indicates moderate discrimination, not a high-performing production model.
+- Gained practical experience with Spark DataFrames and Spark MLlib in a local execution environment.
 
 **[GitHub repository](https://github.com/AmarSwarnkar/Banking-Analytics-Distributed-ML)**
 
 ### 3. Crime Incident Rate Forecasting
 **Python · Pandas · XGBoost · Time-Series Feature Engineering**
 
-A predictive analytics project exploring crime incident trends using historical data.
+**Situation:** Historical crime incident records provide temporal patterns that can be analyzed to understand changes over time and explore forecasting approaches.
 
-- Engineered monthly lag and rolling-window features.
-- Compared regression models and evaluated forecasting performance using time-aware validation.
-- Focused on the distinction between historical pattern analysis and future prediction.
+**Task:** Prepare time-dependent features and evaluate regression models while respecting the chronological structure of the data.
+
+**Action:**
+- Processed a large historical dataset and engineered monthly lag and rolling-window features.
+- Compared regression approaches, including XGBoost.
+- Used time-aware validation to evaluate model behavior rather than relying only on a random train/test split.
+
+**Result:**
+- Produced a time-series-oriented machine learning workflow for crime incident rate prediction.
+- Focused the analysis on temporal validation and the distinction between explaining historical patterns and predicting future observations.
+- Avoided presenting a single headline error metric because the project has had differing metric values across evaluation and reload steps that should be reconciled before publication.
 
 **[GitHub repository](https://github.com/AmarSwarnkar/crime-incident-rate-forecasting) · [Open in Colab](https://colab.research.google.com/github/AmarSwarnkar/crime-incident-rate-forecasting/blob/main/crime-incident-rate-forecasting.ipynb)**
 
 ### 4. Paisabazaar Credit Score Analysis
 **Python · Pandas · NumPy · Data Visualization**
 
-An exploratory analysis of financial behavior and its relationship with credit-score categories, using a dataset of 100,000 records and 28 features.
+**Situation:** Credit-related datasets contain multiple financial and behavioral attributes that can be explored to understand how customer characteristics vary across credit-score categories.
 
+**Task:** Perform structured exploratory analysis and communicate patterns in a way that is relevant to financial and business questions.
+
+**Action:**
+- Worked with a dataset containing **100,000 records and 28 features**.
 - Conducted data exploration, cleaning, and visualization.
-- Examined patterns across credit-score groups and financial attributes.
-- Practiced translating analytical findings into business-relevant observations.
+- Examined relationships and patterns across credit-score groups and financial attributes.
+
+**Result:**
+- Created an exploratory analysis of customer and financial characteristics associated with credit-score categories.
+- Practiced converting a large tabular dataset into visual findings and business-oriented observations.
+- Treated observed relationships as analytical associations rather than evidence of causation.
 
 **[GitHub repository](https://github.com/AmarSwarnkar/paisabazaar-credit-score-analysis) · [Open in Colab](https://colab.research.google.com/github/AmarSwarnkar/paisabazaar-credit-score-analysis/blob/main/paisabazaar-credit-score-analysis.ipynb)**
 
 ### 5. Voyage Analytics
 **Python · Machine Learning · MLOps concepts**
 
-A travel analytics project exploring flight, hotel, and user data, with regression modelling and an introduction to reproducible ML workflows.
+**Situation:** Travel-related data across flights, hotels, and users can be analyzed to explore patterns and support prediction-oriented use cases.
+
+**Task:** Work with travel datasets, develop regression modelling workflows, and apply reproducibility concepts from the MLOps lifecycle.
+
+**Action:**
+- Explored flight, hotel, and user data.
+- Applied regression modelling and evaluated model performance as part of the project workflow.
+- Practiced organizing analytical work around reproducibility and MLOps concepts.
+
+**Result:**
+- Developed a travel analytics and machine learning project that connects data analysis with model-building workflows.
+- Built familiarity with MLOps concepts; this project should be understood as hands-on project work, not a claim of operating a production MLOps platform.
 
 **[GitHub repository](https://github.com/AmarSwarnkar/voyage-analytics-mlops) · [Open in Colab](https://colab.research.google.com/github/AmarSwarnkar/voyage-analytics-mlops/blob/main/Voyage_Analytics_Integrating_MLOps_in_Travelipynb.ipynb)**
 
