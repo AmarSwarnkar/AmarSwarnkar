@@ -41,6 +41,33 @@ I present these projects using the **STAR approach (Situation, Task, Action, Res
 
 **[Repository](https://github.com/AmarSwarnkar/Industrial-Operations-Business-Intelligence) · [Live Streamlit dashboard](https://industrial-operations-business-intelligence-rikd7jy28iggwpxj5z.streamlit.app/) · [Project notebook](https://github.com/AmarSwarnkar/Industrial-Operations-Business-Intelligence/blob/main/Integrated%20Retail%20Analytics%20for%20Store%20Optimization.ipynb)**
 
+<details>
+<summary><strong>Explore project visuals — workflow, forecasting and store segmentation</strong></summary>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AmarSwarnkar/Industrial-Operations-Business-Intelligence/main/outputs/diagrams/project_workflow_flowchart.svg" alt="End-to-end retail analytics project workflow" width="92%">
+</p>
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://raw.githubusercontent.com/AmarSwarnkar/Industrial-Operations-Business-Intelligence/main/outputs/explainability/charts/03_actual_vs_predicted.png" alt="Actual versus predicted retail sales" width="100%">
+      <p align="center"><sub><strong>Forecast evaluation</strong><br>Actual vs. predicted sales</sub></p>
+    </td>
+    <td width="50%">
+      <img src="https://raw.githubusercontent.com/AmarSwarnkar/Industrial-Operations-Business-Intelligence/main/outputs/store_segmentation/charts/store_segmentation_pca.png" alt="Store segmentation PCA visualization" width="100%">
+      <p align="center"><sub><strong>Customer-free store analytics</strong><br>Store clusters projected with PCA</sub></p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AmarSwarnkar/Industrial-Operations-Business-Intelligence/main/python_files/project_diagrams/01_project_architecture.png" alt="Retail analytics project architecture" width="86%">
+  <br><sub><strong>Solution architecture</strong> — data and analytical workflow overview.</sub>
+</p>
+
+</details>
+
 ### 2. Banking Analytics & Distributed Machine Learning
 **Python · PySpark · Spark MLlib · Pandas · NumPy · SciPy · Scikit-learn**
 
