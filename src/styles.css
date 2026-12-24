@@ -221,3 +221,71 @@ img,canvas,svg{max-width:100%}
   .project-card .project-art,.featured-project .project-art{margin-left:12px;margin-right:12px}
   .project-card .project-content,.featured-project .project-content{padding:16px 13px 18px}
 }
+
+
+/* Mobile career journey: horizontal, swipeable progress timeline */
+@media (max-width:700px){
+  .timeline{
+    display:flex;
+    gap:14px;
+    max-width:none;
+    margin:0 -20px;
+    padding:8px 20px 18px;
+    overflow-x:auto;
+    overflow-y:hidden;
+    scroll-snap-type:x mandatory;
+    overscroll-behavior-x:contain;
+    scrollbar-width:thin;
+    scrollbar-color:#83ead566 #ffffff10;
+  }
+  .timeline:before{
+    left:20px;
+    right:20px;
+    top:25px;
+    bottom:auto;
+    width:auto;
+    height:1px;
+    background:linear-gradient(90deg,var(--mint),#53615c 80%,transparent);
+  }
+  .journey-item{
+    flex:0 0 min(82vw,330px);
+    width:min(82vw,330px);
+    min-width:0;
+    display:grid;
+    grid-template-columns:30px 38px minmax(0,1fr);
+    grid-template-rows:42px auto;
+    grid-template-areas:"index marker spacer" "card card card";
+    gap:8px 6px;
+    margin:0;
+    scroll-snap-align:start;
+    align-content:start;
+  }
+  .journey-index{
+    grid-area:index;
+    display:flex;
+    align-items:center;
+    padding:0;
+    font-size:9px;
+  }
+  .journey-marker{
+    grid-area:marker;
+    width:36px;
+    height:36px;
+    background:#0b1513;
+  }
+  .journey-card{
+    grid-area:card;
+    height:100%;
+    min-height:210px;
+    padding:18px 16px;
+    border-radius:7px;
+  }
+  .journey-card h3{font-size:17px;line-height:1.3}
+  .journey-card p{font-size:12px;line-height:1.7}
+  .journey-card:hover{transform:none}
+}
+@media (max-width:390px){
+  .timeline{margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
+  .timeline:before{left:16px;right:16px}
+  .journey-item{flex-basis:84vw;width:84vw}
+}
