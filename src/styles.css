@@ -6,3 +6,7 @@
 .project-art:has(.project-cover-image) .art-grid,.project-art:has(.project-cover-image) .art-orbit,.project-art:has(.project-cover-image) .art-core{display:none}
 .project-art:has(.project-cover-image) .art-caption{z-index:3;background:#08100ed9;padding:6px 8px}
 @media(max-width:650px){.identity-row{gap:12px}.profile-avatar{width:56px;height:56px}.identity-row .kicker{font-size:9px}}
+
+/* Consistent project imagery across every project card */
+.project-art{position:relative;min-height:230px;overflow:hidden;background:#0a1110;border-bottom:1px solid #ffffff14}.project-cover-image{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:16px;background:radial-gradient(ellipse at center,#172b28,#080d0c 78%);z-index:2;opacity:1}.project-art .art-caption{z-index:3;background:#08100ed9;padding:6px 8px}.project-art:has(.project-cover-image) .art-grid,.project-art:has(.project-cover-image) .art-orbit,.project-art:has(.project-cover-image) .art-core{display:none}.whatsapp-button{border-color:#36c875;color:#75e5a2}.whatsapp-button:hover{background:#10351f;border-color:#75e5a2;color:#a4f2c0}
+@media(max-width:650px){.project-art{min-height:190px}}
