@@ -1,5 +1,7 @@
 # Amar Swarnkar
 
+> 🌐 **[Explore my interactive portfolio website](https://amarswarnkar.github.io/)** — projects, dashboards, skills, and career journey.
+
 **Data Analyst | Business Intelligence | Applied Machine Learning**  
 Korba, Chhattisgarh, India · [LinkedIn](https://www.linkedin.com/in/amar-swarnkar/) · [GitHub](https://github.com/AmarSwarnkar)
 
