@@ -134,12 +134,11 @@ I present these projects using the **STAR approach (Situation, Task, Action, Res
 
 ## Education & professional foundation
 
-- **Master of Science in Computer Science: Artificial Intelligence and Machine Learning — Currently enrolled**  
-  AlmaBetter Innovarsity, a full constituent college of Woolf. The academic enrollment letter describes the programme as ECTS-accredited.  
+- **Master of Science (M.S.) in Computer Science — Artificial Intelligence & Machine Learning — Currently pursuing**  
+  **Woolf**, through **AlmaBetter Innovarsity** (a constituent college of Woolf). Academic focus: Data Science, Artificial Intelligence, and Machine Learning. The programme is described as ECTS-accredited in the academic enrollment letter.  
   - Enrollment date: **13 July 2025**
-  - Typical graduation date: **13 January 2027** (subject to individual academic progress and applicable programme arrangements)
+  - Expected completion: **13 January 2027** (subject to academic progress and programme requirements)
   - Programme study commitment: **2,250 hours**
-  - Woolf is identified in the enrollment letter as an accredited European Higher Education Institution (license 2019-015).
 
 - **B.E. in Mechanical Engineering** — Institute of Technology, Korba; Chhattisgarh Swami Vivekanand Technical University (CSVTU).
 - **Earlier professional experience:** approximately five years across site, fabrication, and automobile training work in Odisha and Chhattisgarh.
