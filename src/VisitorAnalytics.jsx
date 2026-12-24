@@ -1,5 +1,5 @@
 import React,{useEffect,useState} from 'react';
-const ANALYTICS_ENDPOINT = ''; // Set to the deployed Cloudflare Worker URL after setup.
+const ANALYTICS_ENDPOINT = 'portfolio-visitor-analytics.amarswarnkar007.workers.dev'; // Set to the deployed Cloudflare Worker URL after setup.
 function getVisitorId(){const key='as_portfolio_visitor_id';let id=localStorage.getItem(key);if(!id){id=crypto.randomUUID();localStorage.setItem(key,id);}return id;}
 export default function VisitorAnalytics(){
  const [choice,setChoice]=useState(()=>localStorage.getItem('as_analytics_consent')||'');
