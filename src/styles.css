@@ -10,3 +10,112 @@
 /* Consistent project imagery across every project card */
 .project-art{position:relative;min-height:230px;overflow:hidden;background:#0a1110;border-bottom:1px solid #ffffff14}.project-cover-image{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:16px;background:radial-gradient(ellipse at center,#172b28,#080d0c 78%);z-index:2;opacity:1}.project-art .art-caption{z-index:3;background:#08100ed9;padding:6px 8px}.project-art:has(.project-cover-image) .art-grid,.project-art:has(.project-cover-image) .art-orbit,.project-art:has(.project-cover-image) .art-core{display:none}.whatsapp-button{border-color:#36c875;color:#75e5a2}.whatsapp-button:hover{background:#10351f;border-color:#75e5a2;color:#a4f2c0}
 @media(max-width:650px){.project-art{min-height:190px}}
+
+
+/* Responsive refinement: phones, tablets, laptops and wide displays */
+html,body,#root{width:100%;max-width:100%;overflow-x:clip}
+img,canvas,svg{max-width:100%}
+.hero,.section-wrap,.contact-panel,.project-card,.journey-card,.skill-card{min-width:0}
+.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding-left:clamp(20px,6vw,100px);padding-right:clamp(20px,6vw,100px)}
+.hero-copy,.hero-visual,.intro-layout>*,.project-content,.contact-panel>div{min-width:0}
+.hero-visual{min-height:320px}
+.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.project-card{min-width:0}
+.project-cover-image{object-fit:contain;max-width:100%}
+.project-content h3,.project-content p,.journey-card p{overflow-wrap:anywhere}
+.button,.project-links a{min-height:44px}
+@media (min-width:1400px){
+ .hero{padding-left:max(8vw,calc((100vw - 1440px)/2));padding-right:max(8vw,calc((100vw - 1440px)/2))}
+ .section-wrap{padding-left:max(10vw,calc((100vw - 1360px)/2));padding-right:max(10vw,calc((100vw - 1360px)/2))}
+}
+@media (max-width:1100px){
+ .hero{gap:24px;padding-top:65px}
+ .hero h1{font-size:clamp(48px,7vw,76px)}
+ .hero-visual{height:440px}
+ .note-a{right:0}
+ .note-b{left:0}
+ .section-wrap{padding-left:clamp(24px,6vw,70px);padding-right:clamp(24px,6vw,70px)}
+ .nav-links{gap:20px}
+ .featured-project{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+ .featured-project .project-content{padding:26px}
+}
+@media (max-width:900px){
+ .header{padding-left:24px;padding-right:24px}
+ .nav-links{gap:15px}
+ .nav-links a,.header-cta{font-size:9px}
+ .hero{grid-template-columns:minmax(0,1fr);min-height:auto;padding-top:64px}
+ .hero-copy{max-width:760px}
+ .hero-visual{width:min(100%,650px);height:clamp(330px,55vw,470px)}
+ .intro-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+ .featured-project{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .featured-project .project-art{margin:18px 0 18px 18px;min-height:250px}
+ .skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .approach-grid{gap:22px}
+}
+@media (max-width:700px){
+ .header{height:66px;padding:0 18px}
+ .mobile-toggle{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px}
+ .header-cta{display:none}
+ .nav-links{display:none;position:absolute;top:66px;left:0;right:0;padding:18px 22px 22px;background:#0a100f;border-bottom:1px solid var(--line);flex-direction:column;gap:6px}
+ .nav-links.open{display:flex}
+ .nav-links a{display:flex;align-items:center;min-height:44px;font-size:11px}
+ .hero{padding:54px 20px 34px;gap:12px}
+ .hero h1{font-size:clamp(44px,11vw,68px);overflow-wrap:anywhere}
+ .hero-lead{font-size:14px;line-height:1.75}
+ .hero-actions{gap:10px}
+ .hero-meta{flex-wrap:wrap;gap:12px 18px;margin-top:30px}
+ .hero-visual{height:clamp(290px,78vw,390px);min-height:0}
+ .floating-note{max-width:48%;padding:8px 10px;gap:8px}
+ .floating-note b{font-size:19px}
+ .floating-note span{font-size:8px}
+ .scene-top,.scene-bottom{left:10px;right:10px;font-size:7px;gap:8px}
+ .section-wrap{padding:70px 20px}
+ .intro-layout{grid-template-columns:minmax(0,1fr);gap:22px;margin-top:30px}
+ .intro h2,.section-heading h2,.contact h2{font-size:clamp(36px,9vw,48px)}
+ .large-copy{font-size:18px}
+ .section-heading{display:block;margin:28px 0 32px}
+ .section-heading>p{margin-top:14px}
+ .timeline{margin-left:0}
+ .timeline:before{left:17px}
+ .journey-item{grid-template-columns:0 38px minmax(0,1fr);gap:8px}
+ .journey-index{display:none}
+ .journey-card{padding:18px 15px}
+ .journey-card h3{font-size:17px}
+ .project-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+ .featured-project{grid-column:auto;display:block}
+ .featured-project .project-art{height:clamp(175px,54vw,260px);min-height:0;margin:10px 14px 0}
+ .project-art{height:clamp(175px,54vw,240px);min-height:0;margin:10px 14px 0}
+ .project-content,.featured-project .project-content{padding:20px 18px}
+ .project-content h3,.featured-project .project-content h3{font-size:21px}
+ .project-content p{min-height:0}
+ .project-links{gap:8px 18px}
+ .skill-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .skill-card{padding:15px;min-height:145px}
+ .skill-card h3{font-size:10px;overflow-wrap:anywhere}
+ .approach-grid{grid-template-columns:minmax(0,1fr);gap:22px;margin-top:32px}
+ .contact-panel{padding:24px 18px;display:block}
+ .contact h2{margin-top:26px}
+ .contact-actions{gap:8px}
+ .button{padding:12px 13px;font-size:9px;min-height:44px}
+ .footer{padding:22px 20px;flex-wrap:wrap;font-size:8px}
+}
+@media (max-width:390px){
+ .wordmark{font-size:20px}
+ .hero{padding-left:16px;padding-right:16px}
+ .hero h1{font-size:clamp(40px,10.5vw,48px)}
+ .hero-actions .button{width:100%}
+ .hero-visual{height:285px}
+ .floating-note{max-width:52%;padding:7px 8px}
+ .section-wrap{padding-left:16px;padding-right:16px}
+ .about-facts{gap:10px}
+ .about-facts b{font-size:15px}
+ .about-facts span{font-size:6px}
+ .skill-grid{grid-template-columns:minmax(0,1fr)}
+ .skill-card{min-height:0}
+ .contact-actions .button{flex:1 1 100%}
+ .footer{padding-left:16px;padding-right:16px}
+}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
