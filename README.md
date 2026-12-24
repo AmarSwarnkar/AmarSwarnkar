@@ -3,7 +3,7 @@
 > 🌐 **[Explore my interactive portfolio website](https://amarswarnkar.github.io/AmarSwarnkar/)** — projects, dashboards, skills, and career journey.
 
 **Data Analyst | Business Intelligence | Applied Machine Learning**  
-Korba, Chhattisgarh, India · [LinkedIn](https://www.linkedin.com/in/amar-swarnkar/) · [GitHub](https://github.com/AmarSwarnkar)
+Korba, Chhattisgarh, India · [LinkedIn](https://www.linkedin.com/in/amar-swarnkar-479a8122/) · [GitHub](https://github.com/AmarSwarnkar)
 
 I turn business and operational data into reliable analysis, interactive dashboards, and practical predictive models. My work combines a foundation in **Mechanical Engineering and industrial operations** with hands-on projects in **data analytics, business intelligence, statistical analysis, and machine learning**.
 
@@ -222,7 +222,7 @@ My engineering background helps me approach analytics with process awareness, st
 
 ## Connect
 
-- **LinkedIn:** [linkedin.com/in/amar-swarnkar](https://www.linkedin.com/in/amar-swarnkar/)
+- **LinkedIn:** [linkedin.com/in/amar-swarnkar](https://www.linkedin.com/in/amar-swarnkar-479a8122/)
 - **GitHub:** [github.com/AmarSwarnkar](https://github.com/AmarSwarnkar)
 
 I welcome opportunities, project collaborations, and conversations with teams working in data analytics, business intelligence, and applied machine learning.
