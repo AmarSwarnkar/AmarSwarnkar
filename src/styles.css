@@ -545,3 +545,36 @@ body{
  .footer-feature-copy strong{font-size:clamp(52px,14vw,82px)}
  .footer-bottom{justify-content:center;text-align:center;flex-direction:column;gap:9px;padding-top:20px}
 }
+
+
+/* Uniform, more compact cards in the rotating 3D project orbit */
+.orbit-project-card{
+  width:150px;
+  height:76px;
+  min-height:76px;
+  grid-template-columns:54px minmax(0,1fr);
+  gap:8px;
+  padding:7px;
+  box-sizing:border-box;
+}
+.orbit-card-image{width:54px;height:60px;min-height:60px;}
+.orbit-card-copy{height:100%;min-height:0;overflow:hidden;}
+.orbit-card-copy small{font-size:6px;line-height:1.2;}
+.orbit-card-copy b{font-size:9px;line-height:1.2;-webkit-line-clamp:2;}
+.orbit-card-copy em{font-size:6px;line-height:1.2;}
+@media(max-width:900px){
+  .orbit-project-card{width:136px;height:72px;min-height:72px;grid-template-columns:48px minmax(0,1fr);gap:7px;padding:6px;}
+  .orbit-card-image{width:48px;height:58px;min-height:58px;}
+}
+@media(max-width:700px){
+  .orbit-project-card{width:120px;height:68px;min-height:68px;grid-template-columns:40px minmax(0,1fr);gap:6px;padding:5px;}
+  .orbit-card-image{width:40px;height:56px;min-height:56px;}
+  .orbit-card-copy{gap:2px;}
+  .orbit-card-copy small{font-size:5px;}
+  .orbit-card-copy b{font-size:7px;-webkit-line-clamp:2;}
+  .orbit-card-copy em{font-size:5px;}
+}
+@media(max-width:390px){
+  .orbit-project-card{width:112px;height:64px;min-height:64px;grid-template-columns:36px minmax(0,1fr);gap:5px;padding:5px;}
+  .orbit-card-image{width:36px;height:52px;min-height:52px;}
+}
