@@ -222,7 +222,7 @@ My engineering background helps me approach analytics with process awareness, st
 
 ## Connect
 
-- **LinkedIn:** [linkedin.com/in/amar-swarnkar](https://www.linkedin.com/in/amar-swarnkar-479a8122/)
+- **LinkedIn:** [linkedin.com/in/amar-swarnkar-479a8122](https://www.linkedin.com/in/amar-swarnkar-479a8122/)
 - **GitHub:** [github.com/AmarSwarnkar](https://github.com/AmarSwarnkar)
 
 I welcome opportunities, project collaborations, and conversations with teams working in data analytics, business intelligence, and applied machine learning.
