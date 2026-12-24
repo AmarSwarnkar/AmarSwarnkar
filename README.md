@@ -93,12 +93,12 @@ I present these projects using the **STAR approach (Situation, Task, Action, Res
 <summary><strong>Explore project visuals — feature importance and model evaluation</strong></summary>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AmarSwarnkar/Banking-Analytics-Distributed-ML/main/assets/profile_visuals/feature-importance.svg" alt="Top 15 feature importance from the optimized Gradient-Boosted Tree model" width="88%">
+  <img src="https://raw.githubusercontent.com/AmarSwarnkar/Banking-Analytics-Distributed-ML/main/assets/profile_visuals/feature-importance.png" alt="Top 15 feature importance from the optimized Gradient-Boosted Tree model" width="88%">
   <br><sub><strong>Model interpretation</strong> — top 15 feature-importance scores from the executed notebook.</sub>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AmarSwarnkar/Banking-Analytics-Distributed-ML/main/assets/profile_visuals/model-performance.svg" alt="Comparison of banking classification model evaluation metrics" width="88%">
+  <img src="https://raw.githubusercontent.com/AmarSwarnkar/Banking-Analytics-Distributed-ML/main/assets/profile_visuals/model-performance.png" alt="Comparison of banking classification model evaluation metrics" width="88%">
   <br><sub><strong>Model evaluation</strong> — comparison of reported classification metrics across implemented models.</sub>
 </p>
 
@@ -127,12 +127,12 @@ I present these projects using the **STAR approach (Situation, Task, Action, Res
 <summary><strong>Explore project visuals — monthly trend and forecast evaluation</strong></summary>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AmarSwarnkar/crime-incident-rate-forecasting/main/assets/profile_visuals/monthly-crime-trend.svg" alt="Monthly crime trend from the notebook analysis" width="88%">
+  <img src="https://raw.githubusercontent.com/AmarSwarnkar/crime-incident-rate-forecasting/main/assets/profile_visuals/monthly-crime-trend.png" alt="Monthly crime trend from the notebook analysis" width="88%">
   <br><sub><strong>Temporal analysis</strong> — monthly incident trend produced by the notebook.</sub>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AmarSwarnkar/crime-incident-rate-forecasting/main/assets/profile_visuals/actual-vs-predicted.svg" alt="Actual versus predicted monthly crime counts" width="88%">
+  <img src="https://raw.githubusercontent.com/AmarSwarnkar/crime-incident-rate-forecasting/main/assets/profile_visuals/actual-vs-predicted.png" alt="Actual versus predicted monthly crime counts" width="88%">
   <br><sub><strong>Forecast evaluation</strong> — actual and predicted monthly counts from the notebook's held-out evaluation.</sub>
 </p>
 
@@ -161,12 +161,12 @@ I present these projects using the **STAR approach (Situation, Task, Action, Res
 <summary><strong>Explore project visuals — credit-score distribution and feature relationships</strong></summary>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AmarSwarnkar/paisabazaar-credit-score-analysis/main/assets/profile_visuals/credit-score-distribution.svg" alt="Distribution of credit score categories in the Paisabazaar dataset" width="78%">
+  <img src="https://raw.githubusercontent.com/AmarSwarnkar/paisabazaar-credit-score-analysis/main/assets/profile_visuals/credit-score-distribution.png" alt="Distribution of credit score categories in the Paisabazaar dataset" width="78%">
   <br><sub><strong>Credit-score distribution</strong> — category counts from the notebook's EDA.</sub>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AmarSwarnkar/paisabazaar-credit-score-analysis/main/assets/profile_visuals/correlation-heatmap.svg" alt="Correlation heatmap of numerical financial features" width="88%">
+  <img src="https://raw.githubusercontent.com/AmarSwarnkar/paisabazaar-credit-score-analysis/main/assets/profile_visuals/correlation-heatmap.png" alt="Correlation heatmap of numerical financial features" width="88%">
   <br><sub><strong>Feature relationships</strong> — correlation heatmap for numerical variables; associations do not establish causation.</sub>
 </p>
 
