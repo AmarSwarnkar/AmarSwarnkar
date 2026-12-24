@@ -89,8 +89,7 @@ I present these projects using the **STAR approach (Situation, Task, Action, Res
 
 **[GitHub repository](https://github.com/AmarSwarnkar/Banking-Analytics-Distributed-ML)**
 
-<details>
-<summary><strong>Explore project visuals — feature importance and model evaluation</strong></summary>
+**Project visuals — feature importance and model evaluation**
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/AmarSwarnkar/Banking-Analytics-Distributed-ML/main/assets/profile_visuals/feature-importance.png" alt="Top 15 feature importance from the optimized Gradient-Boosted Tree model" width="88%">
@@ -102,7 +101,6 @@ I present these projects using the **STAR approach (Situation, Task, Action, Res
   <br><sub><strong>Model evaluation</strong> — comparison of reported classification metrics across implemented models.</sub>
 </p>
 
-</details>
 
 ### 3. Crime Incident Rate Forecasting
 **Python · Pandas · XGBoost · Time-Series Feature Engineering**
@@ -123,8 +121,7 @@ I present these projects using the **STAR approach (Situation, Task, Action, Res
 
 **[GitHub repository](https://github.com/AmarSwarnkar/crime-incident-rate-forecasting) · [Open in Colab](https://colab.research.google.com/github/AmarSwarnkar/crime-incident-rate-forecasting/blob/main/crime-incident-rate-forecasting.ipynb)**
 
-<details>
-<summary><strong>Explore project visuals — monthly trend and forecast evaluation</strong></summary>
+**Project visuals — monthly trend and forecast evaluation**
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/AmarSwarnkar/crime-incident-rate-forecasting/main/assets/profile_visuals/monthly-crime-trend.png" alt="Monthly crime trend from the notebook analysis" width="88%">
@@ -136,7 +133,6 @@ I present these projects using the **STAR approach (Situation, Task, Action, Res
   <br><sub><strong>Forecast evaluation</strong> — actual and predicted monthly counts from the notebook's held-out evaluation.</sub>
 </p>
 
-</details>
 
 ### 4. Paisabazaar Credit Score Analysis
 **Python · Pandas · NumPy · Data Visualization**
@@ -157,8 +153,7 @@ I present these projects using the **STAR approach (Situation, Task, Action, Res
 
 **[GitHub repository](https://github.com/AmarSwarnkar/paisabazaar-credit-score-analysis) · [Open in Colab](https://colab.research.google.com/github/AmarSwarnkar/paisabazaar-credit-score-analysis/blob/main/paisabazaar-credit-score-analysis.ipynb)**
 
-<details>
-<summary><strong>Explore project visuals — credit-score distribution and feature relationships</strong></summary>
+**Project visuals — credit-score distribution and feature relationships**
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/AmarSwarnkar/paisabazaar-credit-score-analysis/main/assets/profile_visuals/credit-score-distribution.png" alt="Distribution of credit score categories in the Paisabazaar dataset" width="78%">
@@ -170,7 +165,6 @@ I present these projects using the **STAR approach (Situation, Task, Action, Res
   <br><sub><strong>Feature relationships</strong> — correlation heatmap for numerical variables; associations do not establish causation.</sub>
 </p>
 
-</details>
 
 ### 5. Voyage Analytics
 **Python · Machine Learning · MLOps concepts**
