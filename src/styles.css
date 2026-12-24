@@ -578,3 +578,9 @@ body{
   .orbit-project-card{width:112px;height:64px;min-height:64px;grid-template-columns:36px minmax(0,1fr);gap:5px;padding:5px;}
   .orbit-card-image{width:36px;height:52px;min-height:52px;}
 }
+
+/* Visitor analytics consent notice */
+.analytics-consent{position:fixed;z-index:100;left:18px;right:18px;bottom:18px;max-width:920px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:20px 22px;border:1px solid rgba(174,255,237,.32);border-radius:14px;background:linear-gradient(145deg,rgba(20,34,31,.98),rgba(7,13,14,.98));box-shadow:0 18px 60px rgba(0,0,0,.58),inset 0 1px rgba(255,255,255,.12);backdrop-filter:blur(18px)}
+.analytics-consent-copy{max-width:660px}.analytics-consent-copy strong{font-size:14px;color:#e9f8f1}.analytics-consent-copy p{font-size:11px;line-height:1.65;color:#aab8b0;margin:7px 0}.analytics-consent-copy a{font:10px var(--mono);color:var(--mint);text-decoration:underline;text-underline-offset:3px}
+.analytics-consent-actions{display:flex;gap:8px;flex-shrink:0}.analytics-consent-actions button{min-height:42px;padding:0 13px;border:1px solid #ffffff30;border-radius:6px;background:#ffffff0a;color:#e9f8f1;font:10px var(--mono);cursor:pointer}.analytics-consent-actions button.accept{background:var(--mint);color:#07110f;border-color:var(--mint)}
+@media(max-width:700px){.analytics-consent{left:10px;right:10px;bottom:10px;display:block;padding:16px}.analytics-consent-copy p{font-size:10px}.analytics-consent-actions{margin-top:12px}.analytics-consent-actions button{flex:1}}
